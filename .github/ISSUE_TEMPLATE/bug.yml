@@ -1,0 +1,29 @@
+name: 不具合の報告
+description: うまく動かないところを教えてください
+title: "[不具合] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **この投稿は公開されます。** メールアドレス・電話番号などの個人の情報は書かないでください。
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: どのマップ・ウェーブで、何をしたら、どうなったか
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動き
+  - type: input
+    id: app
+    attributes:
+      label: アプリのバージョン
+      description: 「設定 > 一般 > iPhoneストレージ > ペンキポップ」で確認できます
+  - type: input
+    id: device
+    attributes:
+      label: 機種と iOS / iPadOS のバージョン
+      placeholder: 例）iPhone 16 / iOS 26.1

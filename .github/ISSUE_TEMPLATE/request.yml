@@ -1,0 +1,15 @@
+name: ご要望
+description: あったらうれしいことを教えてください
+title: "[要望] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **この投稿は公開されます。** 個人の情報は書かないでください。
+  - type: textarea
+    id: idea
+    attributes:
+      label: ほしいもの
+      description: 新しい屋台・マップ・遊びやすさなど、どんな場面で何があるとうれしいか
+    validations:
+      required: true
